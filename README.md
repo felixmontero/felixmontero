@@ -1,83 +1,27 @@
-<div align="center">
+# Hi, I'm Félix Montero 👋
 
-# Hi, I'm Félix 👋
+**Full-stack developer · Computer Engineering student · Mallorca, Spain**
 
-### Computer Engineering student focused on Artificial Intelligence, systems programming and practical software development
+[Portfolio](https://felixmontero.com/) · [LinkedIn](https://www.linkedin.com/in/f%C3%A9lix-montero-595465259/) · [All repositories](https://github.com/felixmontero?tab=repositories)
 
-<p>
-  <a href="https://github.com/felixmontero?tab=followers">
-    <img src="https://img.shields.io/github/followers/felixmontero?style=for-the-badge&logo=github&label=Followers"/>
-  </a>
-  <a href="https://github.com/felixmontero?tab=repositories">
-    <img src="https://img.shields.io/badge/Public%20Repos-View%20Projects-35ce8d?style=for-the-badge&logo=github"/>
-  </a>
-</p>
+I build web apps and games. I also use games to explore how AI agents make decisions, from finding a path through a maze to learning which moves are safe on a frozen lake.
 
-</div>
+## Selected projects
 
----
+| Project | What I built |
+| --- | --- |
+| [**MazeGame v2**](https://github.com/felixmontero/MazeGamev2) | I rebuilt one of my first games for the browser with React and HTML Canvas. Collect coins, find keys and unlock new rooms. [Play the game →](https://mazejuego.netlify.app/) |
+| [**Frozen Lake AI**](https://github.com/felixmontero/PracticaIA2) | I compared Q-learning, SARSA and Monte Carlo in Python to see how agents learn to reach the goal without falling through the ice. |
+| [**TicTacToe Android**](https://github.com/felixmontero/TicTacToeAndroid) | I built a Java app with a hint system that spots winning moves and suggests how to block an opponent. |
+| [**EXT2-style file system**](https://github.com/felixmontero/Practica1SO2) | I implemented a file system in C for my operating systems course to explore how files and directories are stored on disk. |
 
-## About me
+## Tools I use
 
-* 🎓 Computer Engineering student
-* 🤖 Interested in Artificial Intelligence for videogames
-* ⚙️ Strong focus on systems programming and problem solving
-* 🚀 I learn by building real projects
-* 📚 Currently working on AI agents and search algorithms (BFS / A* / Minimax)
+- **Web** — JavaScript, React, HTML, CSS, Node.js, PHP, Laravel
+- **AI and systems** — Python, C, Linux
+- **Android** — Java, XML
+- **Data and infrastructure** — MySQL, MongoDB, Docker, Nginx, Git
 
 ---
 
-## Tech stack
-
-<p>
-  <img src="https://skillicons.dev/icons?i=java,python,js,react,php,laravel,html,css,docker,mysql,git,nginx,apache,linux&theme=dark"/>
-</p>
-
----
-
-## Featured repositories
-
-* **Portfoliov2**
-  Personal portfolio website
-
-* **Practica1SO2**
-  EXT2-like filesystem implementation in C (Operating Systems project)
-
-* **MazeGame**
-  Maze-solving agents using BFS and A* search strategies
-
-* **ia_2025**
-  Artificial Intelligence agents architecture for pathfinding environments
-
----
-
-## Current focus
-
-* 🎯 AI agents for videogames (CS2 bot research project)
-* 🧠 Search algorithms and decision systems
-* 🐧 Operating systems internals and filesystem design
-* 🐳 Containerized environments with Docker
-
----
-
-## Connect with me
-
-<p>
-  <a href="https://www.instagram.com/felix.montero_/">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
-  </a>
-
-  <a href="https://www.youtube.com/c/FenixxQ">
-    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white"/>
-  </a>
-
-  <a href="https://www.twitch.tv/fenixxq">
-    <img src="https://img.shields.io/badge/Twitch-9146FF?style=for-the-badge&logo=twitch&logoColor=white"/>
-  </a>
-</p>
-
----
-
-<div align="center">
-  <sub>Artificial Intelligence · Systems Programming · Software Engineering</sub>
-</div>
+[Instagram](https://www.instagram.com/felix.montero_/) · [YouTube](https://www.youtube.com/c/FenixxQ) · [Twitch](https://www.twitch.tv/fenixxq)
