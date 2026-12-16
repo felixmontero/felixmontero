@@ -14,6 +14,31 @@ I'm a Computer Engineering student in Mallorca. I build React interfaces and Jav
 | A forum REST API for topics and replies. The API uses JWTs to identify users and Spring Data JPA to store discussions. | A chef waits for diners to finish a plate before preparing more sushi. Separate processes coordinate through messages and handle closing time. | I rebuilt my Java maze game for the browser. Collect coins, find keys and open doors across rooms with pixel art animations. |
 | [Explore the API →](https://github.com/felixmontero/WebService-Backend_4PracticaObligatoria) | [See the simulation →](https://github.com/felixmontero/Taller3Concurrente) | [Play →](https://mazejuego.netlify.app/) · [Code](https://github.com/felixmontero/MazeGamev2) |
 
+## AI agents, models and local inference
+
+![AI agents — OpenClaw, Hermes and Codex. Model families — Claude, Gemini, Qwen and DeepSeek. Local AI — running language models locally.](assets/ai.svg)
+
+I experiment with AI coding agents and run language models locally. I also work with machine learning in Python. In a [team study of airline passenger satisfaction](https://github.com/felixmontero/PracticaIA3/blob/main/notebooks/practica3/Entrega_Felix_Javier/Practica3_Complete_Analysis.ipynb), we used scikit-learn to explore which parts of a flight mattered most to passengers.
+
+<details>
+<summary><strong>Technologies I've worked with</strong> · Languages, frameworks, AI, data and infrastructure</summary>
+
+| Area | Tools and techniques |
+| :--- | :--- |
+| AI agents and models | OpenClaw, Hermes, Codex, Claude, Gemini, Qwen, DeepSeek, local LLM inference |
+| Languages | Java, Python, TypeScript, JavaScript, Go, C, PHP, SQL, MATLAB, shell scripting |
+| Frontend | React, HTML5, CSS, Tailwind CSS, Canvas, Vite, Radix UI, React Hook Form, Zod |
+| Backend | Spring Boot, Spring Data JPA, Hibernate, JSP, Node.js, Laravel, REST APIs, JWT |
+| Databases and messaging | MySQL, MongoDB, RabbitMQ, AMQP |
+| Data science | Jupyter, NumPy, pandas, SciPy, scikit-learn, Matplotlib, Seaborn |
+| Machine learning | Classification, clustering, cross-validation, grid search, reinforcement learning, Gymnasium |
+| Games and search | Pygame, BFS, A*, Minimax, Q-learning, SARSA, Monte Carlo, genetic algorithms |
+| Android | Java, XML, AndroidX, Material Components, Gradle |
+| Systems and deployment | Linux, Docker, Nginx, Apache, Netlify, Cloudflare DNS |
+| Development tools | Git, GitHub Actions, Dependabot, Maven, npm, uv, ESLint |
+
+</details>
+
 ## What changes when the ice gets slippery?
 
 In my [Frozen Lake experiment](https://github.com/felixmontero/PracticaIA2), all five methods reached the goal every time on deterministic ice. When the agent could slip, Q-learning led the comparison, finishing **2.2 percentage points** ahead of dynamic programming.
