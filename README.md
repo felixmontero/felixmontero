@@ -1,26 +1,32 @@
-# Hi, I'm Félix Montero 👋
+[![Félix Montero — Full-stack developer in Mallorca, Spain. React, TypeScript, Java and Spring Boot.](assets/profile.svg)](https://felixmontero.com/)
 
-**Full-stack developer · Computer Engineering student · Mallorca, Spain**
+<p align="center">
+  <strong><a href="https://felixmontero.com/">Portfolio</a> · <a href="https://www.linkedin.com/in/f%C3%A9lix-montero-595465259/">LinkedIn</a> · <a href="https://mazejuego.netlify.app/">Play MazeGame</a> · <a href="https://github.com/felixmontero?tab=repositories">All repositories</a></strong>
+</p>
 
-[Portfolio](https://felixmontero.com/) · [LinkedIn](https://www.linkedin.com/in/f%C3%A9lix-montero-595465259/) · [All repositories](https://github.com/felixmontero?tab=repositories)
-
-I build web apps and games. I also use games to explore how AI agents make decisions, from finding a path through a maze to learning which moves are safe on a frozen lake.
+I'm a Computer Engineering student in Mallorca. I build React interfaces and Java APIs. I also use games and simulations to explore how programs make decisions and coordinate with each other.
 
 ## Selected projects
 
-| Project | What I built |
-| --- | --- |
-| [**MazeGame v2**](https://github.com/felixmontero/MazeGamev2) | I rebuilt one of my first games for the browser with React and HTML Canvas. Collect coins, find keys and unlock new rooms. [Play the game →](https://mazejuego.netlify.app/) |
-| [**Frozen Lake AI**](https://github.com/felixmontero/PracticaIA2) | I compared Q-learning, SARSA and Monte Carlo in Python to see how agents learn to reach the goal without falling through the ice. |
-| [**TicTacToe Android**](https://github.com/felixmontero/TicTacToeAndroid) | I built a Java app with a hint system that spots winning moves and suggests how to block an opponent. |
-| [**EXT2-style file system**](https://github.com/felixmontero/Practica1SO2) | I implemented a file system in C for my operating systems course to explore how files and directories are stored on disk. |
+| [![Forum API](assets/forum.svg)](https://github.com/felixmontero/WebService-Backend_4PracticaObligatoria) | [![Sushi queue](assets/queue.svg)](https://github.com/felixmontero/Taller3Concurrente) | [![MazeGame v2](assets/maze.svg)](https://github.com/felixmontero/MazeGamev2) |
+| :--- | :--- | :--- |
+| **Java · Spring Boot · MySQL** | **Go · RabbitMQ** | **React · JavaScript · Canvas** |
+| A forum REST API for topics and replies. The API uses JWTs to identify users and Spring Data JPA to store discussions. | A chef waits for diners to finish a plate before preparing more sushi. Separate processes coordinate through messages and handle closing time. | I rebuilt my Java maze game for the browser. Collect coins, find keys and open doors across rooms with pixel art animations. |
+| [Explore the API →](https://github.com/felixmontero/WebService-Backend_4PracticaObligatoria) | [See the simulation →](https://github.com/felixmontero/Taller3Concurrente) | [Play →](https://mazejuego.netlify.app/) · [Code](https://github.com/felixmontero/MazeGamev2) |
 
-## Tools I use
+## What changes when the ice gets slippery?
 
-- **Web** — JavaScript, React, HTML, CSS, Node.js, PHP, Laravel
-- **AI and systems** — Python, C, Linux
-- **Android** — Java, XML
-- **Data and infrastructure** — MySQL, MongoDB, Docker, Nginx, Git
+In my [Frozen Lake experiment](https://github.com/felixmontero/PracticaIA2), all five methods reached the goal every time on deterministic ice. When the agent could slip, Q-learning led the comparison, finishing **2.2 percentage points** ahead of dynamic programming.
+
+[![Slippery ice success rates. Q-learning 76%, dynamic programming 73.8%, genetic algorithm 65%, SARSA 50.8%, Monte Carlo 31.2%.](assets/lake.svg)](https://github.com/felixmontero/PracticaIA2/blob/main/resultados%20backup/conclusiones.txt)
+
+[Read the experiment results →](https://github.com/felixmontero/PracticaIA2/blob/main/resultados%20backup/conclusiones.txt)
+
+## More code to explore
+
+- [React and TypeScript portfolio](https://github.com/felixmontero/Portfoliov2) — See how I organize the UI into sections and [check the build on pull requests](https://github.com/felixmontero/Portfoliov2/blob/HEAD/.github/workflows/ci.yml) with GitHub Actions.
+- [File system in C](https://github.com/felixmontero/Practica1SO2) — A team project implementing blocks, inodes and directories for an operating systems course.
+- [TicTacToe for Android](https://github.com/felixmontero/TicTacToeAndroid) — A Java hint system that spots winning moves and blocks an opponent.
 
 ---
 
